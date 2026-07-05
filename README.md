@@ -6,6 +6,7 @@
 ![Status](https://img.shields.io/badge/Tests-20%20Passed%20%7C%200%20Failed-brightgreen?style=for-the-badge)
 
 API test suite for the [Restful-Booker API](https://restful-booker.herokuapp.com) covering 10 endpoints, 20 assertions, and full request chaining — executable in Postman or via Newman CLI. Built to demonstrate real-world functional API testing practice including multi-environment configuration, token-based auth, and documented API behaviour anomalies.
+> API Documentation: [Restful-Booker API Docs](https://restful-booker.herokuapp.com/apidoc/index.html)
 
 ---
 
@@ -54,6 +55,8 @@ Restful-Booker API Tests (Collection)
 | LOCAL ENV | https://restful-booker.herokuapp.com | Local / dev testing |
 | SIT ENV | https://restful-booker.herokuapp.com | System integration testing |
 | UAT ENV | https://restful-booker.herokuapp.com | User acceptance testing |
+
+> API Documentation: [Restful-Booker API Docs](https://restful-booker.herokuapp.com/apidoc/index.html)
 
 > **Note:** PROD environment is intentionally excluded. In real projects, testers do not have write access to production — running POST, PUT, PATCH, or DELETE against production is a serious incident risk.
 
@@ -123,9 +126,9 @@ newman run "Restful-Booker API Tests.postman_collection.json" \
 | Total Run Duration | 4.1s |
 | Average Response Time | 331ms |
 
-![Newman HTMLExtra Report](./assets/report-screenshot.png)
 
-**[View Full HTML Report](./report.html)**
+
+**[View Full HTML Report-click on the link and download raw file for reference](https://github.com/ashish-4423/Restful-Booker-API-Testing-Postman/blob/main/report.html)**
 
 ---
 
@@ -169,7 +172,6 @@ During testing, two behaviours were identified that deviate from standard REST c
 
 ## Author
 
-**Your Name**
-📧 your.email@example.com
-🔗 [LinkedIn](https://linkedin.com/in/your-profile)
-🐙 [GitHub](https://github.com/ashish-4423)
+**Ashish Pawar**
+📧 ashishpawar04042003@gmail.com
+🔗 [LinkedIn](www.linkedin.com/in/ashishpawar4423)
